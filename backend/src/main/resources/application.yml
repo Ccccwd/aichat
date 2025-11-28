@@ -1,0 +1,16 @@
+
+server:
+  port: 8080
+
+ai:
+  apiKey: efa640a4-b561-4c9c-b22d-3802f23fc480
+knife4j:
+  enable: true
+  openapi:
+    title: 脑筋急转弯api文档
+    group:
+      default:
+        group-name: 默认分组
+        api-rule: package
+        api-rule-resources:
+          - com.cwd.aichat.controller
